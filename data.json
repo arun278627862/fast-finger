@@ -1,0 +1,1726 @@
+{
+  "active": true,
+  "first_team": null,
+  "teams": [
+    "Team Rocket",
+    "Spartan the Quiz Master",
+    "SMT Stars",
+    "Sharp Shooters",
+    "Team Simba",
+    "Shainin Stars"
+  ],
+  "logs": [
+    {
+      "team": "Winners announced! Winner: Bose's Brave",
+      "timestamp": "2025-09-23 10:34:53",
+      "round": 1,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Bose's Brave",
+      "timestamp": "2025-09-23 10:34:58",
+      "round": 2,
+      "rank": 0
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:35:23",
+      "round": 3,
+      "rank": 1
+    },
+    {
+      "team": "Winners announced! Winner: Bose's Brave",
+      "timestamp": "2025-09-23 10:35:31",
+      "round": 4,
+      "rank": 0
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:35:48",
+      "round": 5,
+      "rank": 1
+    },
+    {
+      "team": "Winners announced! Winner: Bose's Brave",
+      "timestamp": "2025-09-23 10:35:58",
+      "round": 6,
+      "rank": 0
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:49:18",
+      "round": 7,
+      "rank": 1
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:49:33",
+      "round": 8,
+      "rank": 1
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:50:08",
+      "round": 9,
+      "rank": 1
+    },
+    {
+      "team": "Bhagat Battalion",
+      "timestamp": "2025-09-23 10:50:17",
+      "round": 10,
+      "rank": 1
+    },
+    {
+      "team": "Winners announced! Winner: Bose's Brave",
+      "timestamp": "2025-09-23 14:36:10",
+      "round": 11,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 14:38:14",
+      "round": 12,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 14:39:16",
+      "round": 13,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 14:44:26",
+      "round": 14,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 14:44:28",
+      "round": 15,
+      "rank": 0
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 14:45:57",
+      "round": 16,
+      "rank": 1
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 14:46:04",
+      "round": 17,
+      "rank": 2
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 14:49:07",
+      "round": 18,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:28:40",
+      "round": 19,
+      "rank": 1
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:30:06",
+      "round": 20,
+      "rank": 2
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:30:33",
+      "round": 21,
+      "rank": 1
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:30:57",
+      "round": 22,
+      "rank": 2
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:31:24",
+      "round": 23,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 15:31:29",
+      "round": 24,
+      "rank": 1
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:31:29",
+      "round": 25,
+      "rank": 2
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:31:39",
+      "round": 26,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 15:32:01",
+      "round": 27,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:32:05",
+      "round": 28,
+      "rank": 2
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:32:08",
+      "round": 29,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:32:11",
+      "round": 30,
+      "rank": 2
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:32:15",
+      "round": 31,
+      "rank": 1
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:32:20",
+      "round": 32,
+      "rank": 1
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:32:24",
+      "round": 33,
+      "rank": 1
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:33:25",
+      "round": 34,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:33:27",
+      "round": 35,
+      "rank": 2
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:33:27",
+      "round": 36,
+      "rank": 3
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 15:33:28",
+      "round": 37,
+      "rank": 4
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:33:28",
+      "round": 38,
+      "rank": 5
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:33:46",
+      "round": 39,
+      "rank": 1
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:33:46",
+      "round": 40,
+      "rank": 2
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:34:13",
+      "round": 41,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:34:14",
+      "round": 42,
+      "rank": 2
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:34:14",
+      "round": 43,
+      "rank": 3
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:34:15",
+      "round": 44,
+      "rank": 4
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:35:00",
+      "round": 45,
+      "rank": 1
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:35:18",
+      "round": 46,
+      "rank": 1
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:35:56",
+      "round": 47,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 15:35:58",
+      "round": 48,
+      "rank": 2
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 15:35:59",
+      "round": 49,
+      "rank": 3
+    },
+    {
+      "team": "Mind Master",
+      "timestamp": "2025-09-23 15:36:00",
+      "round": 50,
+      "rank": 4
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-23 15:36:52",
+      "round": 51,
+      "rank": 1
+    },
+    {
+      "team": "Nirmaan",
+      "timestamp": "2025-09-23 15:38:28",
+      "round": 52,
+      "rank": 1
+    },
+    {
+      "team": "QA Warriors",
+      "timestamp": "2025-09-23 15:38:28",
+      "round": 53,
+      "rank": 2
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 15:40:19",
+      "round": 54,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 15:41:43",
+      "round": 55,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Admin Avengers",
+      "timestamp": "2025-09-23 15:41:55",
+      "round": 56,
+      "rank": 0
+    },
+    {
+      "team": "Hakuna Matata",
+      "timestamp": "2025-09-23 17:10:58",
+      "round": 57,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-26 14:19:28",
+      "round": 58,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-26 14:19:34",
+      "round": 59,
+      "rank": 1
+    },
+    {
+      "team": "Admin Avengers",
+      "timestamp": "2025-09-26 14:20:30",
+      "round": 60,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Master-1",
+      "timestamp": "2025-09-26 14:53:22",
+      "round": 61,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Avengers",
+      "timestamp": "2025-09-26 15:41:51",
+      "round": 62,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Avengers",
+      "timestamp": "2025-09-26 15:42:00",
+      "round": 63,
+      "rank": 1
+    },
+    {
+      "team": "Sahil ke Avengers",
+      "timestamp": "2025-09-26 15:42:04",
+      "round": 64,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Master-2",
+      "timestamp": "2025-09-26 15:42:14",
+      "round": 65,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Ninjas",
+      "timestamp": "2025-09-26 15:42:19",
+      "round": 66,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Master-1",
+      "timestamp": "2025-09-26 15:42:23",
+      "round": 67,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Ninjas",
+      "timestamp": "2025-09-26 15:46:20",
+      "round": 68,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Ninjas",
+      "timestamp": "2025-09-26 15:49:49",
+      "round": 69,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Master-1",
+      "timestamp": "2025-09-26 15:49:50",
+      "round": 70,
+      "rank": 2
+    },
+    {
+      "team": "Sahil ke Avengers",
+      "timestamp": "2025-09-26 15:49:50",
+      "round": 71,
+      "rank": 3
+    },
+    {
+      "team": "Quiz Avengers",
+      "timestamp": "2025-09-26 15:49:52",
+      "round": 72,
+      "rank": 4
+    },
+    {
+      "team": "Quiz Master-2",
+      "timestamp": "2025-09-26 15:50:58",
+      "round": 73,
+      "rank": 1
+    },
+    {
+      "team": "Sahil ke Avengers",
+      "timestamp": "2025-09-26 15:52:19",
+      "round": 74,
+      "rank": 1
+    },
+    {
+      "team": "Quiz Master-1",
+      "timestamp": "2025-09-26 15:53:42",
+      "round": 75,
+      "rank": 1
+    },
+    {
+      "team": "Winners announced! Winner: Quiz Master-1",
+      "timestamp": "2025-09-26 15:55:25",
+      "round": 76,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Quiz Master-1",
+      "timestamp": "2025-09-26 15:56:51",
+      "round": 77,
+      "rank": 0
+    },
+    {
+      "team": "Winners announced! Winner: Quiz Master-1",
+      "timestamp": "2025-09-26 15:57:34",
+      "round": 78,
+      "rank": 0
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 15:08:12",
+      "round": 79,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 15:11:05",
+      "round": 80,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 15:12:34",
+      "round": 81,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 15:12:46",
+      "round": 82,
+      "rank": 1
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 15:13:43",
+      "round": 83,
+      "rank": 1
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 15:13:47",
+      "round": 84,
+      "rank": 1
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 15:14:49",
+      "round": 85,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 15:16:26",
+      "round": 86,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:17:15",
+      "round": 87,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:17:24",
+      "round": 88,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:18:27",
+      "round": 89,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 15:19:05",
+      "round": 90,
+      "rank": 2
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 15:19:22",
+      "round": 91,
+      "rank": 3
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:20:08",
+      "round": 92,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 15:21:02",
+      "round": 93,
+      "rank": 2
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:22:53",
+      "round": 94,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:23:21",
+      "round": 95,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 15:25:07",
+      "round": 96,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:09:58",
+      "round": 97,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:10:16",
+      "round": 98,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:10:34",
+      "round": 99,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:10:40",
+      "round": 100,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:10:45",
+      "round": 101,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:11:19",
+      "round": 102,
+      "rank": 1
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:11:22",
+      "round": 103,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:11:23",
+      "round": 104,
+      "rank": 2
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:11:24",
+      "round": 105,
+      "rank": 1
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:11:27",
+      "round": 106,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:11:27",
+      "round": 107,
+      "rank": 2
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:11:32",
+      "round": 108,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:11:32",
+      "round": 109,
+      "rank": 2
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:11:35",
+      "round": 110,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:11:39",
+      "round": 111,
+      "rank": 1
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 16:11:43",
+      "round": 112,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:11:48",
+      "round": 113,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:11:51",
+      "round": 114,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:11:53",
+      "round": 115,
+      "rank": 1
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:13:25",
+      "round": 116,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:13:26",
+      "round": 117,
+      "rank": 2
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:13:27",
+      "round": 118,
+      "rank": 3
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 16:13:27",
+      "round": 119,
+      "rank": 4
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:14:22",
+      "round": 120,
+      "rank": 1
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:14:23",
+      "round": 121,
+      "rank": 2
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:14:23",
+      "round": 122,
+      "rank": 3
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:14:24",
+      "round": 123,
+      "rank": 4
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:14:24",
+      "round": 124,
+      "rank": 5
+    },
+    {
+      "team": "SMT Stars",
+      "timestamp": "2025-09-30 16:14:26",
+      "round": 125,
+      "rank": 6
+    },
+    {
+      "team": "Team Rocket",
+      "timestamp": "2025-09-30 16:15:14",
+      "round": 126,
+      "rank": 1
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:15:29",
+      "round": 127,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:15:39",
+      "round": 128,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:15:50",
+      "round": 129,
+      "rank": 2
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:15:52",
+      "round": 130,
+      "rank": 3
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:15:52",
+      "round": 131,
+      "rank": 4
+    },
+    {
+      "team": "Shainin Stars",
+      "timestamp": "2025-09-30 16:17:20",
+      "round": 132,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:17:47",
+      "round": 133,
+      "rank": 1
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:17:48",
+      "round": 134,
+      "rank": 2
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:17:52",
+      "round": 135,
+      "rank": 3
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:18:25",
+      "round": 136,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:18:25",
+      "round": 137,
+      "rank": 2
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:18:33",
+      "round": 138,
+      "rank": 1
+    },
+    {
+      "team": "Sharp Shooters",
+      "timestamp": "2025-09-30 16:18:53",
+      "round": 139,
+      "rank": 1
+    },
+    {
+      "team": "Spartan the Quiz Master",
+      "timestamp": "2025-09-30 16:18:58",
+      "round": 140,
+      "rank": 2
+    },
+    {
+      "team": "Team Simba",
+      "timestamp": "2025-09-30 16:19:03",
+      "round": 141,
+      "rank": 3
+    },
+    {
+      "team": "Winners announced! Winner: Team Rocket",
+      "timestamp": "2025-09-30 16:22:44",
+      "round": 142,
+      "rank": 0
+    }
+  ],
+  "connected_clients": 212,
+  "total_buzzes": 142,
+  "session_start": "2025-09-15 15:48:21",
+  "current_round_rankings": [],
+  "all_time_rankings": {
+    "Sardar's soldiers": {
+      "total_wins": 14,
+      "total_rounds": 35,
+      "average_rank": 2.8,
+      "rank_history": [
+        1,
+        5,
+        5,
+        5,
+        2,
+        2,
+        1,
+        1,
+        1,
+        4,
+        5,
+        5,
+        5,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        3,
+        6,
+        3,
+        3,
+        5,
+        1,
+        1,
+        5,
+        5,
+        1,
+        4,
+        3
+      ]
+    },
+    "Bhagat Battalion": {
+      "total_wins": 57,
+      "total_rounds": 79,
+      "average_rank": 1.518987341772152,
+      "rank_history": [
+        2,
+        5,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        1,
+        5,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "Rani's Regiment": {
+      "total_wins": 203,
+      "total_rounds": 231,
+      "average_rank": 1.225108225108225,
+      "rank_history": [
+        3,
+        6,
+        2,
+        2,
+        3,
+        2,
+        1,
+        2,
+        3,
+        1,
+        4,
+        1,
+        2,
+        1,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        3,
+        4,
+        3,
+        1,
+        2,
+        6,
+        1,
+        3,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "NA": {
+      "total_wins": 3,
+      "total_rounds": 21,
+      "average_rank": 3.5714285714285716,
+      "rank_history": [
+        4,
+        3,
+        4,
+        2,
+        6,
+        1,
+        4,
+        3,
+        5,
+        1,
+        5,
+        6,
+        5,
+        4,
+        1,
+        4,
+        4,
+        2,
+        3,
+        4,
+        4
+      ]
+    },
+    "The Freedom flames": {
+      "total_wins": 14,
+      "total_rounds": 40,
+      "average_rank": 2.625,
+      "rank_history": [
+        7,
+        4,
+        4,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        1,
+        6,
+        4,
+        4,
+        4,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        1,
+        4,
+        6,
+        6,
+        3,
+        2,
+        6,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "Bose's Braves": {
+      "total_wins": 74,
+      "total_rounds": 95,
+      "average_rank": 1.4631578947368422,
+      "rank_history": [
+        8,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3,
+        5,
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    "Team A": {
+      "total_wins": 1,
+      "total_rounds": 1,
+      "average_rank": 1.0,
+      "rank_history": [
+        1
+      ]
+    },
+    "Team B": {
+      "total_wins": 0,
+      "total_rounds": 1,
+      "average_rank": 2.0,
+      "rank_history": [
+        2
+      ]
+    },
+    "Winners announced! Winner: NA": {
+      "total_wins": 0,
+      "total_rounds": 16,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: Bose's Braves": {
+      "total_wins": 0,
+      "total_rounds": 15,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: The Freedom flames": {
+      "total_wins": 0,
+      "total_rounds": 28,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: Bhagat Battalion": {
+      "total_wins": 0,
+      "total_rounds": 3,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: Rani's Regiment": {
+      "total_wins": 0,
+      "total_rounds": 51,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: Bose's Brave": {
+      "total_wins": 0,
+      "total_rounds": 5,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Winners announced! Winner: Admin Avengers": {
+      "total_wins": 0,
+      "total_rounds": 7,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "Admin Avengers": {
+      "total_wins": 7,
+      "total_rounds": 9,
+      "average_rank": 1.4444444444444444,
+      "rank_history": [
+        1,
+        1,
+        1,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "Mind Master": {
+      "total_wins": 1,
+      "total_rounds": 7,
+      "average_rank": 2.857142857142857,
+      "rank_history": [
+        2,
+        2,
+        1,
+        5,
+        2,
+        4,
+        4
+      ]
+    },
+    "Hakuna Matata": {
+      "total_wins": 4,
+      "total_rounds": 8,
+      "average_rank": 1.875,
+      "rank_history": [
+        1,
+        2,
+        1,
+        3,
+        3,
+        1,
+        3,
+        1
+      ]
+    },
+    "QA Warriors": {
+      "total_wins": 4,
+      "total_rounds": 9,
+      "average_rank": 1.5555555555555556,
+      "rank_history": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "Nirmaan": {
+      "total_wins": 8,
+      "total_rounds": 9,
+      "average_rank": 1.1111111111111112,
+      "rank_history": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "Quiz Master-1": {
+      "total_wins": 3,
+      "total_rounds": 4,
+      "average_rank": 1.25,
+      "rank_history": [
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    "Quiz Avengers": {
+      "total_wins": 2,
+      "total_rounds": 3,
+      "average_rank": 2.0,
+      "rank_history": [
+        1,
+        1,
+        4
+      ]
+    },
+    "Sahil ke Avengers": {
+      "total_wins": 2,
+      "total_rounds": 3,
+      "average_rank": 1.6666666666666667,
+      "rank_history": [
+        1,
+        3,
+        1
+      ]
+    },
+    "Quiz Master-2": {
+      "total_wins": 2,
+      "total_rounds": 2,
+      "average_rank": 1.0,
+      "rank_history": [
+        1,
+        1
+      ]
+    },
+    "Quiz Ninjas": {
+      "total_wins": 3,
+      "total_rounds": 3,
+      "average_rank": 1.0,
+      "rank_history": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Winners announced! Winner: Quiz Master-1": {
+      "total_wins": 0,
+      "total_rounds": 3,
+      "average_rank": 0,
+      "rank_history": []
+    },
+    "SMT Stars": {
+      "total_wins": 4,
+      "total_rounds": 7,
+      "average_rank": 2.4285714285714284,
+      "rank_history": [
+        1,
+        1,
+        1,
+        3,
+        1,
+        4,
+        6
+      ]
+    },
+    "Team Rocket": {
+      "total_wins": 7,
+      "total_rounds": 9,
+      "average_rank": 1.3333333333333333,
+      "rank_history": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    "Spartan the Quiz Master": {
+      "total_wins": 8,
+      "total_rounds": 13,
+      "average_rank": 1.3846153846153846,
+      "rank_history": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    "Sharp Shooters": {
+      "total_wins": 5,
+      "total_rounds": 8,
+      "average_rank": 2.0,
+      "rank_history": [
+        1,
+        1,
+        1,
+        5,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "Shainin Stars": {
+      "total_wins": 7,
+      "total_rounds": 12,
+      "average_rank": 1.6666666666666667,
+      "rank_history": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1
+      ]
+    },
+    "Team Simba": {
+      "total_wins": 10,
+      "total_rounds": 14,
+      "average_rank": 1.5,
+      "rank_history": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        2,
+        1,
+        3
+      ]
+    },
+    "Winners announced! Winner: Team Rocket": {
+      "total_wins": 0,
+      "total_rounds": 1,
+      "average_rank": 0,
+      "rank_history": []
+    }
+  },
+  "team_scores": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "scores_submitted": true
+}

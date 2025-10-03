@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fast-finger-game
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --worker-class eventlet -w 1 --bind 0.0.0.0:$PORT app:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: SECRET_KEY
+        value: your-secret-key-change-this-in-production
+      - key: PORT
+        value: 10000
+    healthCheckPath: /admin
